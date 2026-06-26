@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ECONEJO — Conejos de calidad</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@mdi/font@7.4.47/css/materialdesignicons.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/png" href="assets/img/conejo_head_bunny.jpg" />
+  </head>
+  <body>
+    <!-- ===== NAVBAR ===== -->
+    <header id="navbar">
+      <div class="nav-container">
+        <a href="#" class="nav-logo">
+          <i class="fa-solid fa-paw"></i> ECONEJO
+        </a>
+        <nav class="nav-links" id="navLinks">
+          <a href="#gazapos" class="nav-link">Gazapos</a>
+          <a href="#hembras" class="nav-link">Hembras</a>
+          <a href="#machos" class="nav-link">Machos</a>
+          <a href="#comida" class="nav-link">Comida</a>
+          <a href="#informacion" class="nav-link">Info</a>
+          <a href="#footer" class="nav-link">Contacto</a>
+        </nav>
+        <button class="nav-toggle" id="navToggle" aria-label="Menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- ===== OVERLAY MÓVIL ===== -->
+    <div class="nav-overlay" id="navOverlay"></div>
+
+    <!-- ===== HERO ===== -->
+    <section id="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+
+      <img
+        src="assets/img/giphy.gif"
+        alt="Conejo"
+        class="hero-rabbit"
+      />
+
+      <div class="hero-content">
+        <span class="hero-badge"><i class="mdi mdi-rabbit"></i> Criadores desde 2010</span>
+        <h1 class="hero-title">Bienvenido a <span>ECONEJO</span></h1>
+        <p class="hero-subtitle">
+          Tu tienda de confianza para que el conejo sea parte de tu familia.
+        </p>
+        <a href="#gazapos" class="btn btn-primary">
+          Ver categorías <i class="fa-solid fa-arrow-down"></i>
+        </a>
+      </div>
+
+      <div class="hero-waves">
+        <svg class="wave wave-1" viewBox="0 0 1440 320" preserveAspectRatio="none">
+          <path d="M0,160 C240,220 480,80 720,160 C960,240 1200,100 1440,160 L1440,320 L0,320 Z" />
+        </svg>
+        <svg class="wave wave-2" viewBox="0 0 1440 320" preserveAspectRatio="none">
+          <path d="M0,200 C320,260 640,140 960,200 C1280,260 1360,180 1440,200 L1440,320 L0,320 Z" />
+        </svg>
+        <svg class="wave wave-3" viewBox="0 0 1440 320" preserveAspectRatio="none">
+          <path d="M0,240 C180,280 360,200 540,240 C720,280 900,200 1080,240 C1260,280 1380,220 1440,240 L1440,320 L0,320 Z" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- ===== GAZAPOS ===== -->
+    <section class="category" id="gazapos">
+      <div class="container">
+        <div class="category-row">
+          <div class="category-image">
+            <div class="img-frame">
+              <img src="assets/img/gazapo1.jpg" alt="Gigante de Flandes bebé" />
+            </div>
+          </div>
+          <div class="category-info">
+            <span class="section-tag">Cachorros</span>
+            <h2>Gazapos</h2>
+            <p>
+              Nuestros pequeños conejos bebé son ideales para quienes buscan una
+              mascota exótica, tierna y fácil de cuidar. Se entregan sanos, bien
+              alimentados y con todas las indicaciones necesarias.
+            </p>
+            <ul class="info-list">
+              <li><i class="mdi mdi-rabbit"></i> <strong>Recién nacidos:</strong> 40 – 60 g</li>
+              <li><i class="mdi mdi-rabbit"></i> <strong>1 mes:</strong> 250 – 400 g</li>
+              <li><i class="mdi mdi-rabbit"></i> <strong>2 meses:</strong> 500 – 800 g</li>
+              <li><i class="mdi mdi-rabbit"></i> <strong>3 meses:</strong> 900 g – 1.2 kg</li>
+            </ul>
+            <button class="btn btn-primary" onclick="enviarWhatsApp('Gazapos')">
+              <i class="fab fa-whatsapp"></i> Me interesa
+            </button>
+          </div>
+        </div>
+
+        <div class="section-subtitle">
+          <h3>Razas disponibles</h3>
+          <p>Elige la raza que más te guste</p>
+        </div>
+
+        <div class="breed-grid" id="breedGridGazapos">
+          <div class="breed-card">
+            <div class="breed-img">
+              <img src="assets/img/gazapo_californiano.jpg" alt="Californiano" />
+              <div class="breed-overlay">
+                <span>Consultar</span>
+              </div>
+            </div>
+            <div class="breed-info">
+              <h4>Californiano</h4>
+              <p>Raza popular de orejas erectas</p>
+            </div>
+          </div>
+          <div class="breed-card">
+            <div class="breed-img">
+              <img src="assets/img/gazapo_enano_holandes.jpg" alt="Enano Holandés" />
+              <div class="breed-overlay">
+                <span>Consultar</span>
+              </div>
+            </div>
+            <div class="breed-info">
+              <h4>Enano Holandés</h4>
+              <p>Pequeño, ideal para departamentos</p>
+            </div>
+          </div>
+          <div class="breed-card">
+            <div class="breed-img">
+              <img src="assets/img/gazapo_gigante_flandes.jpg" alt="Gigante de Flandes" />
+              <div class="breed-overlay">
+                <span>Consultar</span>
+              </div>
+            </div>
+            <div class="breed-info">
+              <h4>Gigante de Flandes</h4>
+              <p>El más grande y dócil</p>
+            </div>
+          </div>
+          <div class="breed-card">
+            <div class="breed-img">
+              <img src="assets/img/gazapo_mariposa.jpg" alt="Mariposa" />
+              <div class="breed-overlay">
+                <span>Consultar</span>
+              </div>
+            </div>
+            <div class="breed-info">
+              <h4>Mariposa</h4>
+              <p>Manchas distintivas, muy cariñoso</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== HEMBRAS ADULTAS ===== -->
+    <section class="category category-alt" id="hembras">
+      <div class="container">
+        <div class="category-row row-reverse">
+          <div class="category-image">
+            <div class="img-frame">
+              <img src="assets/img/hembra_adulta.jpg" alt="Coneja adulta" />
+            </div>
+          </div>
+          <div class="category-info">
+            <span class="section-tag">Adultas</span>
+            <h2>Hembras Adultas</h2>
+            <p>
+              Nuestras hembras adultas son ideales para la cría o para quienes
+              buscan conejas dóciles y de temperamento tranquilo. Todas están en
+              excelente estado de salud, con buena genética y acostumbradas al
+              contacto humano.
+            </p>
+            <ul class="info-list">
+              <li><i class="mdi mdi-rabbit"></i> <strong>Edad:</strong> 6 meses – 3 años</li>
+              <li><i class="mdi mdi-rabbit"></i> <strong>Razas:</strong> Californiano, Enano Holandés, Gigante de Flandes, Mariposa.</li>
+            </ul>
+            <button class="btn btn-primary" onclick="enviarWhatsApp('Hembras adultas')">
+              <i class="fab fa-whatsapp"></i> Me interesa
+            </button>
+          </div>
+        </div>
+
+        <div class="breed-grid">
+          <div class="breed-card">
+            <div class="breed-img">
+              <img src="assets/img/recien_nacidos.jpg" alt="Recién Nacidos" />
+              <div class="breed-overlay">
+                <span>Ver más</span>
+              </div>
+            </div>
+            <div class="breed-info">
+              <h4>Recién Nacidos</h4>
+              <p>Camadas saludables</p>
+            </div>
+          </div>
+          <div class="breed-card">
+            <div class="breed-img">
+              <img src="assets/img/gazapos_2.jpg" alt="Gazapos" />
+              <div class="breed-overlay">
+                <span>Ver más</span>
+              </div>
+            </div>
+            <div class="breed-info">
+              <h4>Gazapos</h4>
+              <p>Variedad de razas</p>
+            </div>
+          </div>
+          <div class="breed-card">
+            <div class="breed-img">
+              <img src="assets/img/portada_conejos.jpg" alt="Conejos 3 meses" />
+              <div class="breed-overlay">
+                <span>Ver más</span>
+              </div>
+            </div>
+            <div class="breed-info">
+              <h4>Conejos de 3 meses</h4>
+              <p>Listos para su nuevo hogar</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MACHOS ADULTOS ===== -->
+    <section class="category" id="machos">
+      <div class="container">
+        <div class="category-row">
+          <div class="category-image">
+            <div class="img-frame">
+              <img src="assets/img/macho_adulto.jpg" alt="Conejo Macho Adulto" />
+            </div>
+          </div>
+          <div class="category-info">
+            <span class="section-tag">Adultos</span>
+            <h2>Machos Adultos</h2>
+            <p>
+              Nuestros machos adultos son ideales para la cría, con excelente
+              capacidad de monta, buena genética, son extrovertidos y juguetones.
+              Están sanos, bien cuidados y acostumbrados al contacto humano.
+            </p>
+            <ul class="info-list">
+              <li><i class="mdi mdi-rabbit"></i> <strong>Edad:</strong> 7 meses – 3.5 años</li>
+              <li><i class="mdi mdi-rabbit"></i> <strong>Razas:</strong> Californiano, Enano Holandés, Gigante de Flandes, Mariposa.</li>
+            </ul>
+            <button class="btn btn-primary" onclick="enviarWhatsApp('Machos adultos')">
+              <i class="fab fa-whatsapp"></i> Me interesa
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== COMIDA DE CEBA ===== -->
+    <section class="category category-alt" id="comida">
+      <div class="container">
+        <div class="category-row row-reverse">
+          <div class="category-image">
+            <div class="img-frame">
+              <img src="assets/img/comida_ceba_portada.jpg" alt="Comida de ceba" />
+            </div>
+          </div>
+          <div class="category-info">
+            <span class="section-tag">Alimentación</span>
+            <h2>Comida de Ceba</h2>
+            <p>
+              Nuestra comida de ceba está formulada para garantizar un
+              crecimiento rápido y saludable. Contiene el balance ideal de
+              proteínas, fibra y energía para mejorar la conversión alimenticia
+              sin afectar la digestión.
+            </p>
+            <ul class="info-list">
+              <li><i class="mdi mdi-rabbit"></i> <strong>Uso:</strong> desde los 45 días</li>
+              <li><i class="mdi mdi-rabbit"></i> <strong>Presentación:</strong> pellet seco o molido</li>
+              <li><i class="mdi mdi-rabbit"></i> <strong>Proteína:</strong> 16 – 18%</li>
+            </ul>
+            <div class="notice">
+              <i class="fa-solid fa-truck"></i>
+              Pedido desde 1 kg con entrega a domicilio.
+            </div>
+            <button class="btn btn-primary" onclick="enviarWhatsApp('Comida de ceba')">
+              <i class="fab fa-whatsapp"></i> Me interesa
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== INFORMACIÓN ===== -->
+    <section id="informacion">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Sobre nosotros</span>
+          <h2>Conoce más sobre ECONEJO</h2>
+          <p>Más que criadores, amamos lo que hacemos</p>
+        </div>
+
+        <div class="info-grid">
+          <div class="info-card">
+            <div class="info-icon">
+              <i class="fa-solid fa-paw"></i>
+            </div>
+            <h3>Sobre Nosotros</h3>
+            <p>
+              En ECONEJO criamos y cuidamos conejos con cariño y
+              responsabilidad. Brindamos asesoría sobre el cuidado, la
+              alimentación y el bienestar de cada uno de nuestros pequeños.
+            </p>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">
+              <i class="fa-solid fa-clipboard-list"></i>
+            </div>
+            <h3>Servicio por Encargos</h3>
+            <p>
+              ¿Buscas una raza específica o un tipo de alimento? Puedes realizar
+              encargos personalizados y nosotros nos encargamos de prepararlo y
+              coordinar la entrega según tus necesidades.
+            </p>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">
+              <i class="fa-solid fa-truck"></i>
+            </div>
+            <h3>Entregas y Atención</h3>
+            <p>
+              Realizamos entregas a domicilio dentro de la ciudad con seguridad
+              y cuidado. Además, ofrecemos atención directa por WhatsApp para
+              responder tus dudas.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WHATSAPP FLOTANTE ===== -->
+    <a
+      href="https://wa.me/59896405284"
+      target="_blank"
+      class="whatsapp-float"
+      aria-label="WhatsApp"
+    >
+      <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- ===== FOOTER ===== -->
+    <footer id="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <h3><i class="fa-solid fa-paw"></i> ECONEJO</h3>
+            <p>
+              Cuidamos y alimentamos tus conejos con amor, calidad y confianza.
+            </p>
+            <div class="footer-social">
+              <a href="https://www.linkedin.com/in/david-marichal-arencibia-011b5b385" target="_blank" aria-label="LinkedIn">
+                <i class="fab fa-linkedin-in"></i>
+              </a>
+              <a href="https://github.com/damarencibia" target="_blank" aria-label="GitHub">
+                <i class="fab fa-github"></i>
+              </a>
+              <a href="mailto:davidarencibia223@gmail.com" aria-label="Email">
+                <i class="fa-solid fa-envelope"></i>
+              </a>
+              <a href="https://wa.me/59892419330" target="_blank" aria-label="WhatsApp">
+                <i class="fab fa-whatsapp"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-links">
+            <h4>Enlaces rápidos</h4>
+            <a href="#gazapos">Gazapos</a>
+            <a href="#hembras">Hembras Adultas</a>
+            <a href="#machos">Machos Adultos</a>
+            <a href="#comida">Comida de Ceba</a>
+          </div>
+
+          <div class="footer-contact">
+            <h4>Contacto</h4>
+            <a href="https://wa.me/59896405284" target="_blank" class="contact-item">
+              <i class="fab fa-whatsapp"></i> Administrador: +598 9640 5284
+            </a>
+            <a href="mailto:davidarencibia223@gmail.com" class="contact-item">
+              <i class="fa-solid fa-envelope"></i> davidarencibia223@gmail.com
+            </a>
+            <p class="contact-item">
+              <i class="fa-solid fa-location-dot"></i> Montevideo, Uruguay
+            </p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            &copy; 2025 <strong>ECONEJO</strong> — Creado por
+            <a href="https://github.com/damarencibia" target="_blank">damarencibia</a>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ===== BOTÓN SUBIR ===== -->
+    <button id="btnSubir" aria-label="Volver arriba">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
